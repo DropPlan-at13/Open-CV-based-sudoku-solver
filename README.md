@@ -148,3 +148,4 @@ If you are browsing this repo in VS Code or GitHub, add a few images here later 
 
 - Built with Python, OpenCV, NumPy, and scikit-learn
 - Inspired by the challenge of making Sudoku OCR work reliably in real-time
+
